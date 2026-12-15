@@ -1,0 +1,4 @@
+# Local scratch only - never commit exported media.
+*.mp4
+*.jpg
+*.tmp

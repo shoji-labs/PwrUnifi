@@ -1,0 +1,41 @@
+/v1/alarm-hubs                                                 -> 200 2
+/v1/alarm-hubs/{id}                                            -> 404 
+/v1/arm-profiles                                               -> 400 
+/v1/bridges                                                    -> 200 2
+/v1/bridges/{id}                                               -> 404 
+/v1/cameras                                                    -> 200 2618
+/v1/cameras/{id}                                               -> 200 1125
+/v1/cameras/{id}/rtsps-stream                                  -> 200 104
+/v1/cameras/{id}/snapshot                                      -> 200 568386
+/v1/chimes                                                     -> 200 2
+/v1/chimes/{id}                                                -> 404 
+/v1/external/arm-profiles                                      -> 400 
+/v1/external/arm-profiles/{id}                                 -> 400 
+/v1/files/{fileType}                                           -> 400 
+/v1/fobs                                                       -> 200 2
+/v1/fobs/{id}                                                  -> 404 
+/v1/lights                                                     -> 200 2
+/v1/lights/{id}                                                -> 404 
+/v1/link-stations                                              -> 200 2
+/v1/link-stations/{id}                                         -> 404 
+/v1/liveviews                                                  -> 200 400
+/v1/liveviews/{id}                                             -> 404 
+/v1/meta/info                                                  -> 200 32
+/v1/nvrs                                                       -> 200 495
+/v1/relays                                                     -> 200 2
+/v1/relays/{id}                                                -> 404 
+/v1/sensors                                                    -> 200 2
+/v1/sensors/{id}                                               -> 404 
+/v1/sirens                                                     -> 200 2
+/v1/sirens/{id}                                                -> 404 
+/v1/speakers                                                   -> 200 2
+/v1/speakers/{id}                                              -> 404 
+/v1/subscribe/devices                                          -> 404 
+/v1/subscribe/events                                           -> 404 
+/v1/subscribe/updates                                          -> 404 
+/v1/ulp-users                                                  -> 200 4153
+/v1/ulp-users/{id}                                             -> 404 
+/v1/users                                                      -> 200 3681
+/v1/users/{id}                                                 -> 404 
+/v1/viewers                                                    -> 200 2
+/v1/viewers/{id}                                               -> 404 

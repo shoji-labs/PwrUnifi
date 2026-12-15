@@ -1,0 +1,43 @@
+/v1/countries                                                  -> 200 909
+/v1/dpi/applications                                           -> 200 711
+/v1/dpi/categories                                             -> 200 1009
+/v1/info                                                       -> 200 32
+/v1/pending-devices                                            -> 200 58
+/v1/sites                                                      -> 200 150
+/v1/sites/{siteId}/acl-rules                                   -> 400 
+/v1/sites/{siteId}/acl-rules/{aclRuleId}                       -> 400 
+/v1/sites/{siteId}/acl-rules/ordering                          -> 400 
+/v1/sites/{siteId}/clients                                     -> 400 
+/v1/sites/{siteId}/clients/{clientId}                          -> 400 
+/v1/sites/{siteId}/device-tags                                 -> 400 
+/v1/sites/{siteId}/devices                                     -> 400 
+/v1/sites/{siteId}/devices/{deviceId}                          -> 400 
+/v1/sites/{siteId}/devices/{deviceId}/statistics/latest        -> 400 
+/v1/sites/{siteId}/dns/policies                                -> 400 
+/v1/sites/{siteId}/dns/policies/{dnsPolicyId}                  -> 400 
+/v1/sites/{siteId}/firewall/policies                           -> 400 
+/v1/sites/{siteId}/firewall/policies/{firewallPolicyId}        -> 400 
+/v1/sites/{siteId}/firewall/policies/ordering                  -> 400 
+/v1/sites/{siteId}/firewall/zones                              -> 400 
+/v1/sites/{siteId}/firewall/zones/{firewallZoneId}             -> 400 
+/v1/sites/{siteId}/hotspot/guests                              -> 400 
+/v1/sites/{siteId}/hotspot/guests/{guestId}                    -> 400 
+/v1/sites/{siteId}/hotspot/vouchers                            -> 400 
+/v1/sites/{siteId}/hotspot/vouchers/{voucherId}                -> 400 
+/v1/sites/{siteId}/networks                                    -> 400 
+/v1/sites/{siteId}/networks/{networkId}                        -> 400 
+/v1/sites/{siteId}/networks/{networkId}/references             -> 400 
+/v1/sites/{siteId}/radius/profiles                             -> 400 
+/v1/sites/{siteId}/switching/lags                              -> 400 
+/v1/sites/{siteId}/switching/lags/{lagId}                      -> 400 
+/v1/sites/{siteId}/switching/mc-lag-domains                    -> 400 
+/v1/sites/{siteId}/switching/mc-lag-domains/{mcLagDomainId}    -> 400 
+/v1/sites/{siteId}/switching/switch-stacks                     -> 400 
+/v1/sites/{siteId}/switching/switch-stacks/{switchStackId}     -> 400 
+/v1/sites/{siteId}/traffic-matching-lists                      -> 400 
+/v1/sites/{siteId}/traffic-matching-lists/{trafficMatchingListId} -> 400 
+/v1/sites/{siteId}/vpn/servers                                 -> 400 
+/v1/sites/{siteId}/vpn/site-to-site-tunnels                    -> 400 
+/v1/sites/{siteId}/wans                                        -> 400 
+/v1/sites/{siteId}/wifi/broadcasts                             -> 400 
+/v1/sites/{siteId}/wifi/broadcasts/{wifiBroadcastId}           -> 400 
