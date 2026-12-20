@@ -9,8 +9,11 @@ function Get-UniFiNetwork {
     .EXAMPLE
         Get-UniFiNetwork | Format-Table Name, Purpose, Subnet, RemoteSubnets
         Get-UniFiNetwork -Name guest
+
+    .LINK
+        https://shoji-labs.github.io/docs/pwrunifi/get-unifinetwork
     #>
-    [CmdletBinding()]
+    [CmdletBinding(HelpUri = 'https://shoji-labs.github.io/docs/pwrunifi/get-unifinetwork')]
     param(
         # Substring of the network name.
         [string]$Name,

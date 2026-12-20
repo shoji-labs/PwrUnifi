@@ -21,8 +21,11 @@ function Get-UniFiUser {
     .EXAMPLE
         (Get-UniFiUser -Name hazel).Permissions
         # lazy detail map: app scope -> granted levels; .Data is the raw record
+
+    .LINK
+        https://shoji-labs.github.io/docs/pwrunifi/get-unifiuser
     #>
-    [CmdletBinding()]
+    [CmdletBinding(HelpUri = 'https://shoji-labs.github.io/docs/pwrunifi/get-unifiuser')]
     param(
         # Substring of the full name, username or email.
         [string]$Name,

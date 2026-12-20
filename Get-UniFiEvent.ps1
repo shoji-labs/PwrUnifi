@@ -9,8 +9,11 @@ function Get-UniFiEvent {
     .EXAMPLE
         Get-UniFiEvent -Start '2026-12-12 07:20' -End '2026-12-12 07:30'
         Get-UniFiEvent -CameraId <camera-id> -LastMinutes 30
+
+    .LINK
+        https://shoji-labs.github.io/docs/pwrunifi/get-unifievent
     #>
-    [CmdletBinding(DefaultParameterSetName = 'Range')]
+    [CmdletBinding(DefaultParameterSetName = 'Range', HelpUri = 'https://shoji-labs.github.io/docs/pwrunifi/get-unifievent')]
     param(
         [Parameter(ParameterSetName = 'Range')]
         [datetime]$Start,
