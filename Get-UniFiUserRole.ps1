@@ -16,8 +16,11 @@ function Get-UniFiUserRole {
     .EXAMPLE
         Get-UniFiUserRole -User hazel
         # the roles hazel belongs to
+
+    .LINK
+        https://shoji-labs.github.io/docs/pwrunifi/get-unifiuserrole
     #>
-    [CmdletBinding()]
+    [CmdletBinding(HelpUri = 'https://shoji-labs.github.io/docs/pwrunifi/get-unifiuserrole')]
     param(
         # Substring of the role name or system key.
         [string]$Name,

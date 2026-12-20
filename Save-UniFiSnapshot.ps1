@@ -5,8 +5,11 @@ function Save-UniFiSnapshot {
         Save the camera's current snapshot (integration GET
         /v1/cameras/{id}/snapshot) to -OutFile (default: <CameraName>_<utc>.jpg
         in the current directory). Connector and Console modes.
+
+    .LINK
+        https://shoji-labs.github.io/docs/pwrunifi/save-unifisnapshot
     #>
-    [CmdletBinding()]
+    [CmdletBinding(HelpUri = 'https://shoji-labs.github.io/docs/pwrunifi/save-unifisnapshot')]
     param(
         [Parameter(Mandatory, Position = 0)]
         [string]$CameraId,

@@ -3,6 +3,8 @@
 UniFi access for the Pwr profile: one connection object, three transport
 modes, secrets only via 1Password references.
 
+**Documentation:** [shoji-labs.github.io/docs/pwrunifi](https://shoji-labs.github.io/docs/pwrunifi/). `Get-Help <command> -Online` opens a command's page.
+
 | Mode | Base | Key | Reaches |
 |---|---|---|---|
 | Cloud | `https://api.ui.com` | account key (`unifi.ui.com` avatar → API Keys) | Network app sites (`/v1/sites`) |

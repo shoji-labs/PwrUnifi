@@ -17,8 +17,11 @@ function Connect-UniFiConnector {
         Get-UniFiSite
         Connect-UniFiConnector -SiteName default
         Get-UniFiCamera
+
+    .LINK
+        https://shoji-labs.github.io/docs/pwrunifi/connect-unificonnector
     #>
-    [CmdletBinding(DefaultParameterSetName = 'Site')]
+    [CmdletBinding(DefaultParameterSetName = 'Site', HelpUri = 'https://shoji-labs.github.io/docs/pwrunifi/connect-unificonnector')]
     param(
         [Parameter(ParameterSetName = 'Site')]
         [string]$SiteId,

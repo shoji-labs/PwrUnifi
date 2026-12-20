@@ -21,8 +21,11 @@ function Export-UniFiClip {
     .EXAMPLE
         # On the console LAN, real-time 4K:
         Export-UniFiClip -CameraId $cam -Start (Get-Date).AddMinutes(-15) -OutFile recent.mp4
+
+    .LINK
+        https://shoji-labs.github.io/docs/pwrunifi/export-unificlip
     #>
-    [CmdletBinding()]
+    [CmdletBinding(HelpUri = 'https://shoji-labs.github.io/docs/pwrunifi/export-unificlip')]
     param(
         [Parameter(Mandatory, Position = 0)]
         [string]$CameraId,

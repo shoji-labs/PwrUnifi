@@ -8,8 +8,11 @@ function Connect-UniFiCloud {
     .EXAMPLE
         Connect-UniFiCloud -OnePasswordItem 'unifi.ui.com API Key'
         Get-UniFiSite
+
+    .LINK
+        https://shoji-labs.github.io/docs/pwrunifi/connect-unificloud
     #>
-    [CmdletBinding(DefaultParameterSetName = 'OnePass')]
+    [CmdletBinding(DefaultParameterSetName = 'OnePass', HelpUri = 'https://shoji-labs.github.io/docs/pwrunifi/connect-unificloud')]
     param(
         [Parameter(ParameterSetName = 'OnePass')]
         [string]$OnePasswordItem,

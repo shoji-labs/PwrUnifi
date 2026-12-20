@@ -12,8 +12,11 @@ function Connect-UniFiConsole {
     .EXAMPLE
         Connect-UniFiConsole -BaseUrl https://192.0.2.1 -LoginItem 'Console local user'
         Get-UniFiCamera
+
+    .LINK
+        https://shoji-labs.github.io/docs/pwrunifi/connect-unificonsole
     #>
-    [CmdletBinding(DefaultParameterSetName = 'OnePass')]
+    [CmdletBinding(DefaultParameterSetName = 'OnePass', HelpUri = 'https://shoji-labs.github.io/docs/pwrunifi/connect-unificonsole')]
     param(
         [Parameter(Mandatory)]
         [string]$BaseUrl,

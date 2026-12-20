@@ -9,8 +9,11 @@ function Get-UniFiCamera {
     .EXAMPLE
         Get-UniFiCamera | Format-Table
         Get-UniFiCamera -Name gate
+
+    .LINK
+        https://shoji-labs.github.io/docs/pwrunifi/get-unificamera
     #>
-    [CmdletBinding()]
+    [CmdletBinding(HelpUri = 'https://shoji-labs.github.io/docs/pwrunifi/get-unificamera')]
     param(
         [string]$Name
     )

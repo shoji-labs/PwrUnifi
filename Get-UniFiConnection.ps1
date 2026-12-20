@@ -4,8 +4,11 @@ function Get-UniFiConnection {
     .SYNOPSIS
         Show the active connection (mode, base, console, where the key comes
         from). The key value is never displayed.
+
+    .LINK
+        https://shoji-labs.github.io/docs/pwrunifi/get-unificonnection
     #>
-    [CmdletBinding()]
+    [CmdletBinding(HelpUri = 'https://shoji-labs.github.io/docs/pwrunifi/get-unificonnection')]
     param()
 
     if (-not $script:Connection) { return $null }

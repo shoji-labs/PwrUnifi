@@ -14,8 +14,11 @@ function Get-UniFiRoute {
     .EXAMPLE
         Get-UniFiRoute | Format-Table Destination, Source, Via, Name, Enabled
         Get-UniFiRoute -Destination 192.168.15
+
+    .LINK
+        https://shoji-labs.github.io/docs/pwrunifi/get-unifiroute
     #>
-    [CmdletBinding()]
+    [CmdletBinding(HelpUri = 'https://shoji-labs.github.io/docs/pwrunifi/get-unifiroute')]
     param(
         # Substring of the destination subnet, e.g. '192.168.15'.
         [string]$Destination,

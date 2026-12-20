@@ -4,8 +4,11 @@ function Disconnect-UniFi {
     .SYNOPSIS
         Drop the active connection. A session login is logged out on the
         console first (best effort); an API-key connection is just forgotten.
+
+    .LINK
+        https://shoji-labs.github.io/docs/pwrunifi/disconnect-unifi
     #>
-    [CmdletBinding()]
+    [CmdletBinding(HelpUri = 'https://shoji-labs.github.io/docs/pwrunifi/disconnect-unifi')]
     param()
 
     if (-not $script:Connection) { return }

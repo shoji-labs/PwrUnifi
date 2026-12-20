@@ -6,8 +6,11 @@ function Get-UniFiSite {
         /v1/sites), projected to SiteId / HostId / Name / Desc / TimeZone /
         GatewayMac. Works in Cloud mode; in Connector mode it reports the one
         console the connection is pointed at.
+
+    .LINK
+        https://shoji-labs.github.io/docs/pwrunifi/get-unifisite
     #>
-    [CmdletBinding()]
+    [CmdletBinding(HelpUri = 'https://shoji-labs.github.io/docs/pwrunifi/get-unifisite')]
     param()
 
     if (-not $script:Connection) { throw 'Not connected. Run Connect-UniFiCloud first.' }
