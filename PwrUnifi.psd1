@@ -1,7 +1,7 @@
 @{
     RootModule             = 'PwrUnifi.psm1'
 
-    ModuleVersion          = '0.1.0' # x-release-please-version
+    ModuleVersion          = '0.2.0' # x-release-please-version
 
     GUID                   = '91c8e068-8b5a-46c1-b853-45b3b7f1313f'
 
